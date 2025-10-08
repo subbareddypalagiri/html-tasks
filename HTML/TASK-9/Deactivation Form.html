@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deactivate Account</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      padding: 30px;
+    }
+    h2{
+        color: crimson;
+    }
+    form {
+      background-color: #fff;
+      padding: 20px;
+      margin: auto;
+      width: 300px;
+      border: 1px solid #ccc;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+    }
+
+    input[type="submit"],
+    input[type="reset"] {
+      margin-top: 15px;
+      padding: 8px;
+      width: 48%;
+    }
+  </style>
+</head>
+<body>
+  <form>
+    <h2>Deactivate Account</h2>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" required>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" required>
+
+    <label for="reason">Reason for leaving:</label>
+    <select id="reason">
+      <option value="privacy">Concerned about privacy</option>
+      <option value="not-useful">Not finding it useful</option>
+      <option value="too-many-notifications">Too many notifications</option>
+      <option value="other">Other</option>
+    </select>
+
+    <label>
+      <input type="checkbox" required>
+      I confirm I want to deactivate my account.
+    </label>
+
+    <input type="submit" value="Deactivate">
+    <input type="reset" value="Reset">
+  </form>
+</body>
+</html>

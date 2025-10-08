@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>EduVibe – Firebase Test</title>
+  </head>
+  <body>
+    <h1>EduVibe Ultra – Firebase Test</h1>
+    <p id="status">Connecting…</p>
+
+    <!-- Firebase SDK direct import -->
+    <script type="module">
+      // Import Firebase SDK from CDN
+      import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.4/firebase-app.js";
+      import { getAnalytics, isSupported } from "https://www.gstatic.com/firebasejs/10.12.4/firebase-analytics.js";
+
+      // Nee Firebase config ikkada paste chesam
+      const firebaseConfig = {
+        apiKey: "AIzaSyCwiY6slgz07TMyncwX64SQaDOqaqY1nuY",
+        authDomain: "eduvibe-ultra.firebaseapp.com",
+        projectId: "eduvibe-ultra",
+        storageBucket: "eduvibe-ultra.firebasestorage.app",
+        messagingSenderId: "921311464739",
+        appId: "1:921311464739:web:2cb0041d4fe81f927c5096",
+        measurementId: "G-XQT328GB95"
+      };
+
+      // Firebase initialize
+      const app = initializeApp(firebaseConfig);
+
+      // Connection success message
+      document.getElementById("status").textContent =
+        "✅ Connected to Firebase project: " + app.options.projectId;
+
+      // Analytics optional
+      try {
+        if (await isSupported()) getAnalytics(app);
+      } catch (e) {
+        console.log("Analytics not available here (ok for test).");
+      }
+    </script>
+  </body>
+</html>

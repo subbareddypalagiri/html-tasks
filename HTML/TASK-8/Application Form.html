@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Application Form</title>
+  <style>
+    body {
+      background-color: #a4b99f;
+      font-family: 'Trebuchet MS', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px;
+    }
+
+    form {
+      background-color: azure;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(107, 98, 98, 0.1);
+      width: 420px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #00796b;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #004d40;
+      margin-bottom: 20px;
+    }
+
+    fieldset {
+      border: 1px solid #b2dfdb;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+
+    legend {
+      font-weight: bold;
+      color: #00796b;
+      padding: 0 10px;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    input[type="submit"] {
+      background-color: #d75832;
+      color: white;
+      border: none;
+      padding: 12px;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #c55c3c;
+    }
+
+    p {
+      text-align: center;
+      margin-top: 15px;
+      font-size: 14px;
+    }
+
+    a {
+      color: #65b5ac;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <form action="submit.html">
+    <h1>Student Application</h1>
+    <h2>Apply for Admission</h2>
+
+    <fieldset>
+      <legend>Personal Details</legend>
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="dob">Date of Birth</label>
+      <input type="date" id="dob" name="dob" required />
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" required />
+    </fieldset>
+
+    <fieldset>
+      <legend>Academic Info</legend>
+      <label for="course">Course Applying For</label>
+      <input type="text" id="course" name="course" required />
+
+      <label for="year">Academic Year</label>
+      <input type="text" id="year" name="year" required />
+
+      <label for="marks">Previous Marks (%)</label>
+      <input type="number" id="marks" name="marks" required />
+    </fieldset>
+
+    <input type="submit" value="Submit Application" />
+
+    <p>Already applied? <a href="status.html" target="_blank">Check Status</a></p>
+  </form>
+</body>
+</html>
